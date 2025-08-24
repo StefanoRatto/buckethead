@@ -1,0 +1,10 @@
+example.com
+test-site.org
+demo.net
+sample-app.io
+testcorp.biz
+mockcompany.co
+placeholder.info
+dummysite.website
+testdomain.online
+example-org.net
